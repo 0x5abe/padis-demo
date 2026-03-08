@@ -1,0 +1,18 @@
+```
+git commit -a -m"1"
+git branch featureA
+git checkout featureA
+git commit -a -m"2"
+git checkout main
+git commit -a -m"3"
+git checkout featureA
+git commit -a -m"4"
+git checkout main
+git merge featureA
+```
+
+
+# Nuevas features de ToDoApp
+
+uncomplete
+addTimer

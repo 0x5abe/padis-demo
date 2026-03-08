@@ -1,0 +1,15 @@
+{
+  "remoteEnv": {
+    "LOG_ENV": "production"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-vscode.live-server",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "postCreateCommand": "python3 -m pip install --upgrade pip && pip install axe_selenium_python==2.1.6 beautifulsoup4==4.12.3 Jinja2==3.1.4 playwright==1.49.1 psutil==6.1.0 py_mini_racer==0.6.0 PyYAML==6.0.2 Requests==2.32.3 rich==13.8.1 selenium==4.25.0 tree_sitter==0.23.0 tree_sitter_javascript==0.23.0 lxml==4.9.3 click==8.1.7 PyJWT==2.10.1 cryptography==44.0.0 setuptools==75.8.0 && pip install -i https://test.pypi.org/simple/ padislib && (test -f package.json && npm install || echo 'package.json not found, skipping npm install') && echo 'All dependencies installed successfully.'"
+}
